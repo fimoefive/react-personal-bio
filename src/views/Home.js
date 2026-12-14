@@ -30,10 +30,10 @@ export default function Home() {
             </p>
 
             <div className="home-cta">
-              <Button tag={Link} to="/bio" color="info" className="home-btn">
+              <Button tag={Link} to="/bio" color="dark" className="home-btn">
                 About Me
               </Button>
-              <Button tag={Link} to="/contact" outline color="info" className="home-btn">
+              <Button tag={Link} to="/contact" outline color="dark" className="home-btn">
                 Get In Touch
               </Button>
             </div>
