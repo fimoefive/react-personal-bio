@@ -1,0 +1,94 @@
+@import '../../styles/variables';
+
+.bio-container {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.bio-card {
+  border: none;
+  border-radius: 1rem;
+  padding: 1rem 0.5rem;
+}
+
+.bio-eyebrow {
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: darken($favColor, 25%);
+  margin-bottom: 1rem;
+}
+
+.bio-avatar {
+  width: 180px;
+  height: 225px;
+  margin: 0 auto 1rem;
+  border-radius: 1rem;
+  background-color: $favColor;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 4px solid #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+  }
+}
+
+.bio-name {
+  margin-bottom: 0.25rem;
+  font-weight: 700;
+}
+
+.bio-tagline {
+  color: #6c757d;
+  margin-bottom: 1.5rem;
+}
+
+.bio-divider {
+  width: 60px;
+  margin: 0 auto 1.5rem;
+  border-top: 3px solid $favColor;
+}
+
+.bio-text {
+  color: #495057;
+  line-height: 1.7;
+}
+
+.bio-badges {
+  margin: 1.5rem 0 0.5rem;
+}
+
+.bio-badge {
+  margin: 0.25rem;
+  padding: 0.5em 0.9em;
+}
+
+.bio-social {
+  margin-top: 1rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin: 0 0.4rem;
+    border-radius: 50%;
+    background-color: #f1f3f5;
+    color: #495057;
+    font-size: 1.2rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+
+    &:hover {
+      background-color: $favColor;
+      color: #fff;
+    }
+  }
+}
