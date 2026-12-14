@@ -1,0 +1,65 @@
+@import '../../styles/variables';
+
+.home-hero {
+  padding: 4rem 1rem 3rem;
+  text-align: center;
+}
+
+.home-avatar {
+  width: 160px;
+  height: 200px;
+  margin: 0 auto 1.5rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+  }
+}
+
+.home-eyebrow {
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #343a40;
+  margin-bottom: 0.5rem;
+}
+
+.home-title {
+  font-weight: 800;
+  font-size: 2.75rem;
+  margin-bottom: 0.25rem;
+  color: #212529;
+}
+
+.home-subtitle {
+  font-size: 1.25rem;
+  color: #495057;
+  margin-bottom: 1.25rem;
+  font-weight: 500;
+}
+
+.home-lead {
+  color: #343a40;
+  line-height: 1.7;
+  max-width: 32rem;
+  margin: 0 auto 2rem;
+}
+
+.home-cta {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.home-cta .home-btn {
+  padding: 0.65rem 1.75rem;
+  border-radius: 2rem;
+  font-weight: 600;
+}
