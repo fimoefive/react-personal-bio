@@ -48,9 +48,9 @@ export default function Bio() {
 
               <hr className="bio-divider" />
 
-              <p className="bio-text">I am a native Texan born in the smallest county in Texas.</p>
+              <p className="bio-text">I am a native Texan from the smallest county geographically in Texas.</p>
 
-              <p className="bio-text">Studied audio engineering, music business, and later transitioned into software development.</p>
+              <p className="bio-text">Studied audio engineering, music business, and later transitioned into software development. I enjoy combining my technical skills with my creative background to build innovative solutions. With a focus on problem-solving and user experience, I strive to make technology more accessible and effective. I am passionate about creating meaningful experiences through technology. I have a strong commitment to continuous learning and growth for my technical pursuits and career goals.</p>
 
               <div className="bio-badges">
                 {skills.map((skill) => (

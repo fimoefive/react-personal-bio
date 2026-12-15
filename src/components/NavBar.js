@@ -27,12 +27,12 @@ const NavBar = ({ admin }) => {
     <>
       <div>
         <Navbar color="light" light expand="md">
-          <Link className="navbar-brand" to="/">Martin</Link>
+          <Link className="navbar-brand" to="/">Main</Link>
           <NavbarToggler onClick={toggle} />
           <Collapse isOpen={isOpen} navbar>
             <Nav className="mr-auto" navbar>
               <NavItem>
-                <Link className="nav-link" to="/bio">BIO</Link>
+                <Link className="nav-link" to="/bio">About Me</Link>
               </NavItem>
               {/* <NavItem>
                 <Link className="nav-link" to="/display-projects">Projects</Link>
