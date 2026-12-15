@@ -15,7 +15,7 @@ export default function Experience() {
         <Col md="12" lg="10" xl="9">
           <Card className="bio-card shadow-sm">
             <CardBody className="text-left p-4 p-md-5">
-              <h6 className="bio-eyebrow text-center">IT EXPERIENCE</h6>
+              <h1 className="bio-eyebrow text-center">IT EXPERIENCE</h1>
 
               <div className="resume-container">
                 {/* Summary */}
