@@ -64,9 +64,9 @@ export default function Experience() {
 
                   <article className="job-entry">
                     <div className="job-header">
-                      <h5 className="job-title">
+                      <h7 className="job-title">
                         Application Support Analyst II | CSI, Brentwood, TN
-                      </h5>
+                      </h7>
                       <span className="job-dates">August 2026 – Present</span>
                     </div>
                     <ul className="job-duties">
@@ -90,9 +90,9 @@ export default function Experience() {
 
                   <article className="job-entry">
                     <div className="job-header">
-                      <h5 className="job-title">
+                      <h7 className="job-title">
                         Application Developer | Tennessee Farm Bureau Insurance, Columbia, TN
-                      </h5>
+                      </h7>
                       <span className="job-dates">March 2023 – August 2026</span>
                     </div>
                     <ul className="job-duties">
@@ -131,9 +131,9 @@ export default function Experience() {
 
                   <article className="job-entry">
                     <div className="job-header">
-                      <h5 className="job-title">
+                      <h7 className="job-title">
                         Application Programmer | Tom James Company, Franklin, TN
-                      </h5>
+                      </h7>
                       <span className="job-dates">May 2022 – March 2023</span>
                     </div>
                     <ul className="job-duties">

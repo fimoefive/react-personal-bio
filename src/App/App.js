@@ -30,8 +30,8 @@ function App() {
   }, []);
 
   useEffect(() => {
-    getProjects().then((resp) => setProjects(resp));
-    getTechnologies().then((resp) => setTechnologies(resp));
+    getProjects().then((resp) => setProjects(resp)).catch(() => undefined);
+    getTechnologies().then((resp) => setTechnologies(resp)).catch(() => undefined);
   }, []);
 
   return (
