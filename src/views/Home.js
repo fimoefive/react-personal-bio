@@ -21,7 +21,7 @@ export default function Home() {
 
             <p className="home-eyebrow">WELCOME TO MY PORTFOLIO</p>
             <h1 className="home-title">Martin Sisk</h1>
-            <p className="home-subtitle">Developer. Audio Engineer. Musician. Problem Solver.</p>
+            <p className="home-subtitle">IT Professional. Developer. Problem Solver </p>
             <p className="home-lead">
               I bring together software development, IT experience, and a creative background in audio engineering to build thoughtful technology solutions. My focus is on solving problems, improving user experiences, and making complex technology easier to use.
             </p>

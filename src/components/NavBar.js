@@ -27,7 +27,7 @@ const NavBar = ({ admin }) => {
     <>
       <div>
         <Navbar color="light" light expand="md">
-          <Link className="navbar-brand" to="/">Main</Link>
+          <Link className="navbar-brand" to="/">Martin Sisk</Link>
           <NavbarToggler onClick={toggle} />
           <Collapse isOpen={isOpen} navbar>
             <Nav className="mr-auto" navbar>
@@ -36,10 +36,10 @@ const NavBar = ({ admin }) => {
               </NavItem>
               {/* <NavItem>
                 <Link className="nav-link" to="/display-projects">Projects</Link>
-              </NavItem>
+              {/* </NavItem> */}
               <NavItem>
-                <Link className="nav-link" to="/display-technologies">Technologies</Link>
-              </NavItem> */}
+                <Link className="nav-link" to="/Experience">Experience</Link>
+              </NavItem>
               <NavItem>
                 <Link className="nav-link" to="/projects">Admin Projects</Link>
               </NavItem>
@@ -47,7 +47,7 @@ const NavBar = ({ admin }) => {
                 <Link className="nav-link" to="/technologies">Admin Technologies</Link>
               </NavItem>
               <NavItem>
-                <Link className="nav-link" to="/contact">CONTACT</Link>
+                <Link className="nav-link" to="/contact">Contact</Link>
               </NavItem>
               {/* {admin && authenticated()} */}
               {admin !== null

@@ -3,6 +3,7 @@ import { Route, Switch, Redirect } from 'react-router-dom';
 import PropTypes from 'prop-types';
 import Home from '../views/Home';
 import Bio from '../components/Bio';
+import Experience from '../components/Experience';
 import Projects from '../views/Projects';
 import SingleProject from '../views/SingleProject';
 import Technologies from '../views/Technologies';
@@ -38,6 +39,10 @@ function Routes({
           <Route
             path='/bio'
             component={Bio}
+          />
+          <Route
+            path='/experience'
+            component={Experience}
           />
           {/* <Route
             exact path='/display-projects'
