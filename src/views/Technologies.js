@@ -1,11 +1,11 @@
 import PropTypes from 'prop-types';
 import React, { useState } from 'react';
-import { Button } from 'reactstrap';
+import { Button, Alert } from 'reactstrap';
 import TechnologyCard from '../components/TechnologyCard';
 import TechnologyForm from '../forms/TechnologyForm';
 
 function Technologies({
-  admin, technologies, setTechnologies
+  admin, technologies, setTechnologies, error
 }) {
   const [showAddTech, setAddTech] = useState(false);
 
@@ -17,6 +17,11 @@ function Technologies({
     <div className="techView">
       <div className="card-container">
         <br />
+        {error
+          && <Alert color="danger">
+            Unable to load technologies right now. Please check your connection and try again.
+          </Alert>
+        }
         <div>
           {!showAddTech
             ? <Button className="addTechBtn" admin={admin} onClick={handleClick}>Add Technology</Button>
@@ -49,6 +54,7 @@ function Technologies({
 Technologies.propTypes = {
   technologies: PropTypes.array,
   setTechnologies: PropTypes.func,
+  error: PropTypes.instanceOf(Error),
   admin: PropTypes.any
 };
 

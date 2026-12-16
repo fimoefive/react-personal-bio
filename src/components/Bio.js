@@ -10,7 +10,7 @@ import {
 import avatar from '../assets/profile.jpg';
 import './comStyles/bio.scss';
 
-const skills = ['Texan', 'Audio Engineering', 'Music Business'];
+const skills = ['Texan', 'Audio Engineer', 'Application Developer', 'Musician', 'IT Professional'];
 
 const socialLinks = [
   {
@@ -34,7 +34,7 @@ export default function Bio() {
   return (
     <Container className="bio-container">
       <Row className="justify-content-center">
-        <Col md="8" lg="6">
+        <Col md="12" lg="8" xl="7">
           <Card className="bio-card shadow-sm">
             <CardBody className="text-center">
               <p className="bio-eyebrow">ABOUT ME</p>
@@ -42,15 +42,30 @@ export default function Bio() {
               <div className="bio-avatar">
                 <img src={avatar} alt="Martin Sisk" />
               </div>
+              <section className="bio-section">
+                <header className="bio-header">
+                  <h2 className="bio-name">Martin Sisk</h2>
+                  <p className="bio-tagline">Audio Engineer to Developer</p>
+                </header>
 
-              <h2 className="bio-name">Martin Sisk</h2>
-              <p className="bio-tagline">Audio Engineer turned Developer</p>
+                <hr className="bio-divider" />
 
-              <hr className="bio-divider" />
-
-              <p className="bio-text">I am a native Texan born in the smallest county in Texas.</p>
-
-              <p className="bio-text">Studied audio engineering, music business, and later transitioned into software development.</p>
+                <div className="bio-text">
+                  <p>
+                    I am a native Texan from the smallest county geographically in Texas.
+                  </p>
+                  <p>
+                    I studied audio engineering and music business before transitioning into
+                    software development, where I combine my technical skills with my creative
+                    background to build innovative solutions.
+                  </p>
+                  <p>
+                    With a focus on problem-solving and user experience, I strive to make
+                    technology more accessible and effective—creating meaningful experiences
+                    driven by a commitment to continuous learning and growth.
+                  </p>
+                </div>
+              </section>
 
               <div className="bio-badges">
                 {skills.map((skill) => (

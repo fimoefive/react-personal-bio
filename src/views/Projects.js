@@ -1,12 +1,12 @@
 import PropTypes from 'prop-types';
 import React, { useState } from 'react';
-import { Button } from 'reactstrap';
+import { Button, Alert } from 'reactstrap';
 import ProjectCard from '../components/ProjectCard';
 import ProjectForm from '../forms/ProjectForm';
 // import './viewStyles/projects.scss';
 
 function Projects({
-  admin, projects, setProjects
+  admin, projects, setProjects, error
 }) {
   const [showAddProject, setAddProject] = useState(false);
 
@@ -18,6 +18,11 @@ function Projects({
     <div className="proView">
       <div className="card-container">
         <br />
+        {error
+          && <Alert color="danger">
+            Unable to load projects right now. Please check your connection and try again.
+          </Alert>
+        }
         <div>
           {!showAddProject
             ? <Button className="addPrjBtn" onClick={handleClick}>Add Project</Button>
@@ -50,6 +55,7 @@ function Projects({
 Projects.propTypes = {
   projects: PropTypes.array,
   setProjects: PropTypes.func,
+  error: PropTypes.instanceOf(Error),
   admin: PropTypes.any
 };
 

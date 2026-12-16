@@ -3,6 +3,7 @@ import { Route, Switch, Redirect } from 'react-router-dom';
 import PropTypes from 'prop-types';
 import Home from '../views/Home';
 import Bio from '../components/Bio';
+import Experience from '../components/Experience';
 import Projects from '../views/Projects';
 import SingleProject from '../views/SingleProject';
 import Technologies from '../views/Technologies';
@@ -28,7 +29,8 @@ PrivateRoute.propTypes = {
 
 function Routes({
   admin, projects,
-  setProjects, technologies, setTechnologies
+  setProjects, projectsError,
+  technologies, setTechnologies, technologiesError
 }) {
   return (
     <>
@@ -38,6 +40,10 @@ function Routes({
           <Route
             path='/bio'
             component={Bio}
+          />
+          <Route
+            path='/experience'
+            component={Experience}
           />
           {/* <Route
             exact path='/display-projects'
@@ -55,7 +61,7 @@ function Routes({
             exact path='/projects'
             admin={admin}
             component={() => <Projects admin={admin}
-              projects={projects} setProjects={setProjects} />}
+              projects={projects} setProjects={setProjects} error={projectsError} />}
           />
           <Route
             path='/projects/:firebaseKey'
@@ -65,7 +71,7 @@ function Routes({
             exact path='/technologies'
             admin={admin}
             component={() => <Technologies admin={admin}
-              technologies={technologies} setTechnologies={setTechnologies} />}
+              technologies={technologies} setTechnologies={setTechnologies} error={technologiesError} />}
           />
           <Route
             path='/technologies/:firebaseKey'
@@ -94,8 +100,10 @@ function Routes({
 Routes.propTypes = {
   projects: PropTypes.array,
   setProjects: PropTypes.func,
+  projectsError: PropTypes.instanceOf(Error),
   technologies: PropTypes.array,
   setTechnologies: PropTypes.func,
+  technologiesError: PropTypes.instanceOf(Error),
   admin: PropTypes.any
 };
 
