@@ -16,6 +16,8 @@ const adminUIDs = [
 function App() {
   const [projects, setProjects] = useState([]);
   const [technologies, setTechnologies] = useState([]);
+  const [projectsError, setProjectsError] = useState(null);
+  const [technologiesError, setTechnologiesError] = useState(null);
   const [admin, setAdmin] = useState(null);
 
   useEffect(() => {
@@ -30,8 +32,18 @@ function App() {
   }, []);
 
   useEffect(() => {
-    getProjects().then((resp) => setProjects(resp)).catch(() => undefined);
-    getTechnologies().then((resp) => setTechnologies(resp)).catch(() => undefined);
+    getProjects()
+      .then((resp) => setProjects(resp))
+      .catch((error) => {
+        console.error('Failed to load projects:', error);
+        setProjectsError(error);
+      });
+    getTechnologies()
+      .then((resp) => setTechnologies(resp))
+      .catch((error) => {
+        console.error('Failed to load technologies:', error);
+        setTechnologiesError(error);
+      });
   }, []);
 
   return (
@@ -41,8 +53,10 @@ function App() {
         <Routes admin={admin}
           projects={projects}
           setProjects={setProjects}
+          projectsError={projectsError}
           technologies={technologies}
           setTechnologies={setTechnologies}
+          technologiesError={technologiesError}
         />
       </Router>
     </div>
