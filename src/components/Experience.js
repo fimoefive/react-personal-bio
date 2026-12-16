@@ -15,7 +15,7 @@ export default function Experience() {
         <Col md="12" lg="10" xl="9">
           <Card className="bio-card shadow-sm">
             <CardBody className="text-left p-4 p-md-5">
-              <h1 className="bio-eyebrow text-center">IT EXPERIENCE</h1>
+              <h1 className="experience-title text-center">IT EXPERIENCE</h1>
 
               <div className="resume-container">
                 {/* Summary */}
@@ -64,9 +64,10 @@ export default function Experience() {
 
                   <article className="job-entry">
                     <div className="job-header">
-                      <h7 className="job-title">
+                      <h5 className="job-title">
                         Application Support Analyst II | CSI, Brentwood, TN
-                      </h7>
+                      </h5>
+                      {' '}
                       <span className="job-dates">August 2026 – Present</span>
                     </div>
                     <ul className="job-duties">
@@ -90,9 +91,10 @@ export default function Experience() {
 
                   <article className="job-entry">
                     <div className="job-header">
-                      <h7 className="job-title">
+                      <h5 className="job-title">
                         Application Developer | Tennessee Farm Bureau Insurance, Columbia, TN
-                      </h7>
+                      </h5>
+                      {' '}
                       <span className="job-dates">March 2023 – August 2026</span>
                     </div>
                     <ul className="job-duties">
@@ -131,9 +133,10 @@ export default function Experience() {
 
                   <article className="job-entry">
                     <div className="job-header">
-                      <h7 className="job-title">
+                      <h5 className="job-title">
                         Application Programmer | Tom James Company, Franklin, TN
-                      </h7>
+                      </h5>
+                      {' '}
                       <span className="job-dates">May 2022 – March 2023</span>
                     </div>
                     <ul className="job-duties">

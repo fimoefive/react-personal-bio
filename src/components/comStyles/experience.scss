@@ -11,14 +11,6 @@
   padding: 1rem 0.5rem;
 }
 
-.bio-eyebrow {
-  letter-spacing: 0.15em;
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: darken($favColor, 25%);
-  margin-bottom: 1rem;
-}
-
 .bio-avatar {
   width: 180px;
   height: 225px;
@@ -89,6 +81,83 @@
     &:hover {
       background-color: $favColor;
       color: #495057;
+    }
+  }
+}
+
+.experience-title {
+  letter-spacing: 0.14em;
+  font-size: 1.0rem;
+  font-weight: 700;
+  color: darken($favColor, 25%);
+  margin-bottom: 1rem;
+}
+
+.resume-container {
+  text-align: left;
+}
+
+.resume-summary {
+  margin-bottom: 2rem;
+
+  p {
+    color: #495057;
+    line-height: 1.7;
+  }
+}
+
+.resume-skills {
+  margin-bottom: 2rem;
+}
+
+.skills-list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+
+  li {
+    margin-bottom: 0.75rem;
+    color: #495057;
+    line-height: 1.6;
+  }
+}
+
+.resume-experience {
+  .job-entry {
+    margin-bottom: 1.75rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .job-header {
+    margin-bottom: 0.5rem;
+  }
+
+  .job-title {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #212529;
+  }
+
+  .job-dates {
+    display: block;
+    margin-top: 0.15rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: darken($favColor, 25%);
+  }
+
+  .job-duties {
+    margin-bottom: 0;
+    padding-left: 1.25rem;
+    color: #495057;
+    line-height: 1.6;
+
+    li {
+      margin-bottom: 0.4rem;
     }
   }
 }
