@@ -30,5 +30,4 @@ yarn-error.log*
 # ssh keys - never commit private keys
 id_rsa
 id_rsa.pub
-config
 *.pem

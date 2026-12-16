@@ -90,7 +90,7 @@
   },
   "devDependencies": {
     "@babel/eslint-parser": "^7.16.3",
-    "eslint-config-airbnb-base": "^14.2.1",
+    "eslint-config-airbnb-base": "^15.0.0",
     "eslint-plugin-react": "^7.23.1",
     "patch-package": "^8.0.1",
     "sass": "^1.69.5"
