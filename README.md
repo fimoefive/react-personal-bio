@@ -28,9 +28,13 @@ A responsive React portfolio that presents my biography, experience, projects, t
 
 ## Screenshots
 
-| Home | Projects | Technologies |
-| --- | --- | --- |
-| <img src="https://user-images.githubusercontent.com/58958998/120896675-3065e200-c5e8-11eb-86a4-64c18b73fff8.png" alt="Bio home page" width="420"> | <img src="https://user-images.githubusercontent.com/58958998/120896681-3360d280-c5e8-11eb-850c-d4bed9b834cb.png" alt="Bio projects page" width="420"> | <img src="https://user-images.githubusercontent.com/58958998/120896686-36f45980-c5e8-11eb-99f3-b9a9061ea64b.png" alt="Bio technologies page" width="420"> |
+| Home | About Me |
+| --- | --- |
+| <img src="./public/Screenshot%20Main_page.jpg" alt="Bio home page" width="420"> | <img src="./public/Screenshot%20About_ME.jpg" alt="Bio about me page" width="420"> |
+
+| Projects | Technologies |
+| --- | --- |
+| <img src="https://user-images.githubusercontent.com/58958998/120896681-3360d280-c5e8-11eb-850c-d4bed9b834cb.png" alt="Bio projects page" width="420"> | <img src="https://user-images.githubusercontent.com/58958998/120896686-36f45980-c5e8-11eb-99f3-b9a9061ea64b.png" alt="Bio technologies page" width="420"> |
 
 ## Getting Started
 
